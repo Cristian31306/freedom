@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand colors: Premium Cyan and Deep Blue -->
+    <color name="primary">#00E5FF</color>
+    <color name="primaryContainer">#003340</color>
+    <color name="onPrimary">#000000</color>
+    
+    <color name="secondary">#0077FF</color>
+    <color name="secondaryContainer">#001D40</color>
+    
+    <color name="background">#050505</color>
+    <color name="surface">#121212</color>
+    <color name="surfaceVariant">#1E1E1E</color>
+    
+    <color name="onSurface">#F5F5F5</color>
+    <color name="onSurfaceVariant">#A0A0A0</color>
+    
+    <color name="text_primary">#F5F5F5</color>
+    <color name="text_secondary">#A0A0A0</color>
+    
+    <color name="error">#FF4B4B</color>
+</resources>
